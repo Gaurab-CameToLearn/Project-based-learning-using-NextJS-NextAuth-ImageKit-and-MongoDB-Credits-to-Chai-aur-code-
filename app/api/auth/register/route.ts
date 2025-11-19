@@ -75,3 +75,8 @@ export async function POST (request: NextRequest) {
 
 // we dont know if our method is working in which edge? if we dont know in which edge it is working in?
 // so, to check user from db, there will be a one foremost step, i.e check for db conn
+
+
+
+
+// TS is for mainly login, sign in, to work with it, make new file auth.ts in lib folder
